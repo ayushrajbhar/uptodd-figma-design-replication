@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UpTodd - Frontend Assignment</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <a class="brand" href="#">
+        <img src="images/logo.png" alt="UpTodd logo" class="logo-img" />
+      </a>
+
+      <button id="navToggle" class="nav-toggle" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="mainNav" class="nav">
+        <ul class="nav-list">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Programs</a></li>
+          <li><a href="#">Success Story</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </nav>
+
+      <a href="#" class="btn primary">Book a Free Demo</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <h2>The Proof is in the Play: <span>Watch How Babies Thrive!</span></h2>
+      <p>Busy Parents, Smart Choice! Invest 10 Mins a day to a Brighter Tomorrow</p>
+
+      <div class="slider">
+        <button class="slider-btn prev" aria-label="Previous slide">&#10094;</button>
+        <div class="slides-wrapper">
+          <div class="slides">
+            <div class="slide">
+              <img src="images/image1.png" alt="Slide 1" />
+              <p>Rishit can observe 300+ fruits &amp; vegetables, Let's see how he does?</p>
+            </div>
+            <div class="slide">
+              <img src="images/image1.png" alt="Slide 2" />
+              <p>Rishit can observe 300+ fruits &amp; vegetables, Let's see how he does?</p>
+            </div>
+            <div class="slide">
+              <img src="images/image1.png" alt="Slide 3" />
+              <p>Rishit can observe 300+ fruits &amp; vegetables, Let's see how he does?</p>
+            </div>
+            <!-- duplicates for smooth sliding -->
+            <div class="slide">
+              <img src="images/image1.png" alt="Slide 4" />
+              <p>Rishit can observe 300+ fruits &amp; vegetables, Let's see how he does?</p>
+            </div>
+            <div class="slide">
+              <img src="images/image1.png" alt="Slide 5" />
+              <p>Rishit can observe 300+ fruits &amp; vegetables, Let's see how he does?</p>
+            </div>
+            <div class="slide">
+              <img src="images/image1.png" alt="Slide 6" />
+              <p>Rishit can observe 300+ fruits &amp; vegetables, Let's see how he does?</p>
+            </div>
+          </div>
+        </div>
+        <button class="slider-btn next" aria-label="Next slide">&#10095;</button>
+      </div>
+
+      <button class="btn secondary">See All</button>
+    </div>
+  </section>
+
+  <section class="program">
+    <div class="container program-content">
+      <div class="text-section">
+        <h2>
+          UpTodd Expert Personalised Program –<br />
+          <span>Nurtures baby’s genius potential</span>
+        </h2>
+        <p>
+          Holistic Approach of development on complete foundational Pillars – 
+          <strong>Just 10 Minutes a day</strong>
+        </p>
+
+        <div class="pillars">
+          <button>4 Cognitive Pillars</button>
+          <button>4 Creativity Pillars</button>
+          <button>4 Physical Pillars</button>
+          <button>4 Moral &amp; Ethical Pillars</button>
+          <button>Intuition &amp; Foresight Development</button>
+        </div>
+
+        <a href="#" class="btn primary">Explore the Details</a>
+        <p class="note">
+          Brain stimulating home environment by best on the Planet. We have your back in this journey.
+        </p>
+      </div>
+      <div class="image-section">
+        <img src="images/baby.png" alt="Baby Illustration" />
+      </div>
+    </div>
+  </section>
+
+  <section class="footer-cta">
+    <div class="container footer-cta-content">
+      <p class="footer-cta-text">
+        Stop overspending on generic and harmful toys without seeing results on baby's development
+      </p>
+      <a href="#" class="btn primary">Explore Programs</a>
+      <p class="footer-cta-sub">
+        All-in-one solution at your usual budget—with year-long kits featuring unique, organic materials for personalized brain development
+      </p>
+    </div>
+  </section>
+
+  <script src="/script.js"></script>
+</body>
+</html>
